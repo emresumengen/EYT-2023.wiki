@@ -7,6 +7,6 @@ Yurtdışı borçlanma yöntemi ile eksik prim günlerinin tamamlanması vb. dur
 Askerlik, doğum gibi süreler için tanınan özel borçlanmalar yukarıdaki koşula istisna edilmiştir.
 
 
-=head2 Yurtdisindakilerin e-Devlet'ten Basvurusu Sirasinda
+=head2 Yurtdışında yerleşik emekli adayları için e-Devlet başvurusunda ilgili olabilecek bir detay
 
 Yabancı Ülkelerde Geçen Hizmetler kısmında sorulan Aylık Alıyor Mu sorusuna, eğer yurtdışında Emekli Aylığı alır durumdaysa Evet, yoksa Hayır şeklinde yanıt verilmesi gerekiyor.
