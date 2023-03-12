@@ -56,10 +56,9 @@ Mart 2023’te yapılan EYT düzenlemesi **9 Eylül 1999 öncesinde ilk kez sigo
 
 ### Tablo-1: Emeklilik için gerekli Sigortalılık Süresi ve Prim Gün Sayısı şartı
 
-![Emeklilikte Sigortalılık Süresi ve Prim Gün Miktarları](https://drive.google.com/file/d/1SgFv4f_dLu76nXIyLLuyIEsfIks09kpH/view)
-
 ![EYT-Sure-ve-Prim-Gunleri](https://user-images.githubusercontent.com/17110197/224577371-cdc513da-4ed3-467a-9c13-fa46eee0e446.jpeg)
 
+(Resim Özgür Erdursun'a aittir. Detaylar ve bilgi icin [web sayfası](http://ozgurerdursun.com/Default.aspx)'na göz atmanızı tavsiye ederim.)
 
 ***
 
