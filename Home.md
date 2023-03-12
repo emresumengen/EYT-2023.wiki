@@ -6,7 +6,7 @@ Emeklilikte Yaşa Takılanlar ile ilgili 7438 no’lu Kanun’da yapılan düzen
 
 Yapılan düzenlemeye göre, 8 Eylül 1999 tarihi ve öncesinde ilk kez SGK’da sigortalı olmuş kişilerin, emeklilik hakkı kazanmaları için gereken Yaş Sınırı kaldırılmış durumda. Ancak, düzenleme emekli olmak ve/veya emekli maaşına hak kazanmak için gereken Ödenmiş Prim Gün Sayısı ve Sigortalılık Süresi konusunda bir değişiklik getirmiyor.
 
-Yani, yaş sınırı olmadan, aşağıdaki ([Tablo-1](https://github.com/emresumengen/EYT-2023/wiki/Home/_edit#tablo-1-emeklilik-i%C3%A7in-gerekli-sigortal%C4%B1l%C4%B1k-s%C3%BCresi-ve-prim-g%C3%BCn-say%C4%B1s%C4%B1-%C5%9Fart%C4%B1)) Sigortalılık Süresi ve Prim Gün Sayısı’nı doldurmuş kişiler emekli aylığı bağlanması için başvuruda bulunabilirler.
+Yani, yaş sınırı olmadan, aşağıdaki ([Tablo-1](https://github.com/emresumengen/EYT-2023/wiki#tablo-1-emeklilik-i%C3%A7in-gerekli-sigortal%C4%B1l%C4%B1k-s%C3%BCresi-ve-prim-g%C3%BCn-say%C4%B1s%C4%B1-%C5%9Fart%C4%B1)) Sigortalılık Süresi ve Prim Gün Sayısı’nı doldurmuş kişiler emekli aylığı bağlanması için başvuruda bulunabilirler.
 
 Değişiklik, başvuru için belirli bir süreyi kapsamıyor, bir limiti yok. Belirtilen zamanda ilk sigortalılık başlangıcı olanlar, belirlenmiş süreleri tamamladıklarında başvuru yapabilirler.
 
