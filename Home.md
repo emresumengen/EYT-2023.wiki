@@ -1,22 +1,15 @@
-Türkiye Emeklilikte Yaşa Takılanlar (EYT) Hakkındaki 2023 Mart Ayı Düzenlemesi sonrasında bilinenler
+# Türkiye Emeklilikte Yaşa Takılanlar (EYT) Hakkındaki 2023 Mart Ayı Düzenlemesi sonrasında bilinenler
 
 
 Emeklilikte Yaşa Takılanlar ile ilgili 7438 no’lu Kanun’da yapılan düzenleme TBMM’de 1 Mart 2023’te onaylanması üzerine 3 Mart 2023’te Resmi Gazete’de 32121 sayısı ile yayınlanarak yürürlüğe girdi.
-[Resmi Gazete](https://www.resmigazete.gov.tr/eskiler/2023/03/20230303-8.htm)
+([Resmi Gazete](https://www.resmigazete.gov.tr/eskiler/2023/03/20230303-8.htm))
 
-Yapılan düzenlemeye göre, 8 Eylül 1999 tarihi ve öncesinde ilk kez SGK’da sigortalı olmuş kişilerin, emeklilik hakkı kazanmaları için gereken Yaş Sınırı kaldırılmış durumda. Ancak, düzenleme emekli olmak ve/veya emekli maaşına hak kazanmak için gereken Ödenmiş Prim Gün Sayısı ve Sigortalılık Süresi konusunda bir değişiklik getirmiyor.
+
+Yapılan düzenlemeye göre, **8 Eylül 1999 tarihi ve öncesinde ilk kez SGK’da sigortalı olmuş** kişilerin, emeklilik hakkı kazanmaları için gereken **Yaş Sınırı kaldırılmış** durumda. Ancak, düzenleme emekli olmak ve/veya emekli maaşına hak kazanmak için gereken **Ödenmiş Prim Gün Sayısı ve Sigortalılık Süresi konusunda bir değişiklik getirmiyor**.
 
 Yani, yaş sınırı olmadan, aşağıdaki ([Tablo-1](https://github.com/emresumengen/EYT-2023/wiki#tablo-1-emeklilik-i%C3%A7in-gerekli-sigortal%C4%B1l%C4%B1k-s%C3%BCresi-ve-prim-g%C3%BCn-say%C4%B1s%C4%B1-%C5%9Fart%C4%B1)) Sigortalılık Süresi ve Prim Gün Sayısı’nı doldurmuş kişiler emekli aylığı bağlanması için başvuruda bulunabilirler.
 
 Değişiklik, başvuru için belirli bir süreyi kapsamıyor, bir limiti yok. Belirtilen zamanda ilk sigortalılık başlangıcı olanlar, belirlenmiş süreleri tamamladıklarında başvuru yapabilirler.
-
-** [Yurtdışında yaşayan ve çalışanlar için onemli not](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisi-borclanmasi-hakkinda)
-
-
-
-
-### Tablo-1: Emeklilik için gerekli Sigortalılık Süresi ve Prim Gün Sayısı şartı
-
 
 Emeklilik hakkından faydalanabilmek için hali hazırda bir işyerinde çalışanların öncelikle emeklilik amacı ile işlerinden ayrılmaları gerekiyor. Ancak bundan sonraki 30 gün içerisinde çalıştıkları iş yerine geri dönmeleri durumunda, işveren bu kişiler için %5 oranında vergi indirimi alıyor.
 
@@ -26,6 +19,12 @@ Yeni Başvuru seçilmesi
 Tahsis Talep Türü’ne Yaşlılık Aylığı, Sigortalı Türü’ne de emekli olacağınız sigorta tipi (4A yada 4B gibi) girilmesi
 Sonraki ekranda emekli ağlığının hangi banka ve şubeye yatırılması istenildiğinin girilmesi
 gerekiyor.
+
+** [Yurtdışında yaşayan ve çalışanlar için onemli not](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisi-borclanmasi-hakkinda)
+
+### Tablo-1: Emeklilik için gerekli Sigortalılık Süresi ve Prim Gün Sayısı şartı
+
+
 
 ** Yurtdışında yerleşik emekli adayları için ilgili olabilecek bir detay
 Yabancı Ülkelerde Geçen Hizmetler kısmında sorulan Aylık Alıyor Mu sorusuna, eğer yurtdışında Emekli Aylığı alır durumdaysa Evet, yoksa Hayır şeklinde yanıt verilmesi gerekiyor.
