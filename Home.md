@@ -19,6 +19,7 @@ Yeni Başvuru seçilmesi
 Tahsis Talep Türü’ne Yaşlılık Aylığı, Sigortalı Türü’ne de emekli olacağınız sigorta tipi (4A yada 4B gibi) girilmesi
 Sonraki ekranda emekli ağlığının hangi banka ve şubeye yatırılması istenildiğinin girilmesi
 gerekiyor.
+** [Yurtdışında yerleşik emekli adayları için e-Devlet başvurusunda ilgili olabilecek bir detay](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisindakilerin-e-devletten-basvurusu-sirasinda)
 
 ** [Yurtdışında yaşayan ve çalışanlar için onemli not](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisi-borclanmasi-hakkinda)
 
@@ -26,7 +27,6 @@ gerekiyor.
 
 
 
-** Yurtdışında yerleşik emekli adayları için ilgili olabilecek bir detay
 Yabancı Ülkelerde Geçen Hizmetler kısmında sorulan Aylık Alıyor Mu sorusuna, eğer yurtdışında Emekli Aylığı alır durumdaysa Evet, yoksa Hayır şeklinde yanıt verilmesi gerekiyor.
 
 İşlem tamamlandığında bilgiler e-Devlet üzerinden SGK sistemine iletilerek işleme alınmak için sıraya giriyor. e-Devlet’te PDF olarak barkodlu SGK başvuru belgenizi görebilir, bilgisayarınıza saklamak üzere kaydedebilirsiniz.
