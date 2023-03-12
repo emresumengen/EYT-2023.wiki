@@ -58,6 +58,9 @@ Mart 2023’te yapılan EYT düzenlemesi **9 Eylül 1999 öncesinde ilk kez sigo
 
 ![Emeklilikte Sigortalılık Süresi ve Prim Gün Miktarları](https://drive.google.com/file/d/1SgFv4f_dLu76nXIyLLuyIEsfIks09kpH/view)
 
+![EYT-Sure-ve-Prim-Gunleri](https://user-images.githubusercontent.com/17110197/224577371-cdc513da-4ed3-467a-9c13-fa46eee0e446.jpeg)
+
+
 ***
 
 [Ekler](https://github.com/emresumengen/EYT-2023/wiki/Ekler)
