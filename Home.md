@@ -21,34 +21,18 @@ Sonraki ekranda emekli ağlığının hangi banka ve şubeye yatırılması iste
 gerekiyor.
 ** [Yurtdışında yerleşik emekli adayları için e-Devlet başvurusunda ilgili olabilecek bir detay](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisindakilerin-e-devletten-basvurusu-sirasinda)
 
-** [Yurtdışında yaşayan ve çalışanlar için onemli not](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisi-borclanmasi-hakkinda)
-
-### Tablo-1: Emeklilik için gerekli Sigortalılık Süresi ve Prim Gün Sayısı şartı
-
-
-
-Yabancı Ülkelerde Geçen Hizmetler kısmında sorulan Aylık Alıyor Mu sorusuna, eğer yurtdışında Emekli Aylığı alır durumdaysa Evet, yoksa Hayır şeklinde yanıt verilmesi gerekiyor.
-
 İşlem tamamlandığında bilgiler e-Devlet üzerinden SGK sistemine iletilerek işleme alınmak için sıraya giriyor. e-Devlet’te PDF olarak barkodlu SGK başvuru belgenizi görebilir, bilgisayarınıza saklamak üzere kaydedebilirsiniz.
 
 Başvurusunu e-Devlet yada diğer kanallar üzerinden yapan başvuru sahipleri, SGK’nın https://uyg.sgk.gov.tr/DYSEvrakTakip sayfasından durumunu takip edebilirler. Burada, başvuru sırasında sağlanan belgedeki Kurum Evrak No bilgisi ile takip yapılabiliyor.
 
 Başvuruların yoğunluğundan dolayı, işleme alma sürelerinin uzayabileceği görüşü hakim. Ancak, her durumda başvuru sıranız geldiğinde, emekli maaşına hak kazandıysanız maaşınız gerekirse geriye dönük olarak bağlanacaktır. Emekliler, her durumda başvurdukları aydan sonraki ayın ilk gününden itibaren emekli maaşı kazanırlar. Bu durumda, örneğin, Mart 2023 ayı içinde başvurusunu yapmış bir kişinin süreci ne zaman tamamlanırsa tamamlansın, Nisan 2023 ayı başından itibaren emekli maaşı bağlanacak, gerekirse ödeme tarihinde geriye doğru geçen aylara ait maaş da yatırılacak deniliyor.
 
-Güncelleme:
+### Güncelleme:
 Çıkan bazı haberlere göre, Türkiye’de 2000-2008 yılları arasında sigortalı olarak ilk kez işe girenlere yönelik de bir düzenleme ve iyileştirme yapılması düşünülüyor. Ancak henüz bu konuda elle tutulur bir gelişme bulunmuyor.
 [Mynet Haberi](https://finans.mynet.com/haber/detay/ekonomi/eyt-tamam-sira-2000-sonrasi-sigortalilar-ve-emeklilerde-intibak-ve-erken-emeklilik-icin-calisma/460084/)
 Mart 2023’te yapılan EYT düzenlemesi 9 Eylül 1999 öncesinde ilk kez sigortalı olmuş kişileri kapsıyor.
 
 
+** [Yurtdışında yaşayan ve çalışanlar için onemli not](https://github.com/emresumengen/EYT-2023/wiki/EYT-2023---Yurtdisinda-yasayan-ve-calisanlar#yurtdisi-borclanmasi-hakkinda)
 
-
-Ekler:
-SGK Emeklilik Hesaplama Uygulaması
-Bu uygulama üzerinde kimlik ve sigorta bilgileriniz ile SGK sistemindeki kayıtlı verilerinize ve bu verilere göre hak kazanacağınız emekli maaşı bilgisine ulaşabilirsiniz.
-https://uyg.sgk.gov.tr/AylikHesap/
-
-
-Almanya ile Türkiye arasındaki Çifte Vergilendirme Anlaşması
-Türkiye Cumhuriyeti ile Almanya Federal Cumhuriyeti arasında çifte vergilendirmeyi önlemek amacıyla 19 Eylül 2011'de yeni anlaşma imzalanmıştır. Bu anlaşmanın detayına aşağıdaki bağlantıdan ulaşılabilir.
-https://tuerkei.diplo.de/tr-de/themen/wirtschaft/-/1807442
+### Tablo-1: Emeklilik için gerekli Sigortalılık Süresi ve Prim Gün Sayısı şartı
